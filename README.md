@@ -66,3 +66,13 @@ I am an **iOS Engineer** from Armenia with **3+ years** shipping apps from scrat
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Aslanyan99n&theme=tokyonight&hide_border=true" alt="streak" height="200" />
 </p>
+
+---
+
+## Contribution Breakdown
+
+<p align="center">
+  <img src="./assets/contribution-breakdown.svg" alt="Public GitHub activity: commits 100%; pull requests, issues, and code reviews 0%." width="480" />
+  <br />
+  <sub>Public activity for the 12 months ending December 11, 2026</sub>
+</p>
