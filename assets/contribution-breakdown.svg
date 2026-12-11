@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="270" viewBox="0 0 480 270" role="img" aria-labelledby="title description">
+  <title id="title">Public GitHub contribution breakdown</title>
+  <desc id="description">Commits 100%, pull requests 0%, issues 0%, and code reviews 0%.</desc>
+  <style>
+    .card { fill: #f6f8fc; stroke: #d9e2ef; }
+    .grid { fill: none; stroke: #c9d5e6; }
+    .axis { fill: none; stroke: #a2b3cb; stroke-dasharray: 3 4; }
+    .label { fill: #40516c; font: 500 13px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    .value { fill: #182b49; font: 700 15px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    .accent { fill: #3b57cb; stroke: #3b57cb; }
+    @media (prefers-color-scheme: dark) {
+      .card { fill: #161f36; stroke: #303e5b; }
+      .grid { stroke: #34435f; }
+      .axis { stroke: #5e7092; }
+      .label { fill: #bdc9df; }
+      .value { fill: #edf2ff; }
+      .accent { fill: #9caeff; stroke: #9caeff; }
+    }
+  </style>
+  <rect class="card" x="1" y="1" width="478" height="268" rx="18" />
+  <path class="grid" d="M240 61 318 139 240 217 162 139Z M240 87 292 139 240 191 188 139Z M240 113 266 139 240 165 214 139Z" />
+  <path class="axis" d="M162 139H318 M240 61V217" />
+  <path class="accent" d="M240 139V61" stroke-width="4" stroke-linecap="round" />
+  <circle class="accent" cx="240" cy="61" r="5" />
+  <circle class="accent" cx="240" cy="139" r="3" />
+  <g text-anchor="middle">
+    <text class="label" x="240" y="25">Commits</text>
+    <text class="value" x="240" y="44">100%</text>
+    <text class="label" x="240" y="239">Issues</text>
+    <text class="value" x="240" y="257">0%</text>
+  </g>
+  <g text-anchor="end">
+    <text class="label" x="145" y="135">Code reviews</text>
+    <text class="value" x="145" y="153">0%</text>
+  </g>
+  <g text-anchor="start">
+    <text class="label" x="335" y="135">Pull requests</text>
+    <text class="value" x="335" y="153">0%</text>
+  </g>
+</svg>
